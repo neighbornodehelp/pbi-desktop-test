@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "shipments"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e9488dde-434b-4910-aa0c-f0b44ff4c4b3"
+  }
+}
