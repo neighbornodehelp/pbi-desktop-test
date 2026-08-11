@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 169.10568237304688,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 8
+          },
+          "nodeIndex": "Orders",
+          "nodeLineageTag": "d191b8da-9372-4983-aa2f-f9fdc9d0f1b7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 262,
+            "y": 0
+          },
+          "nodeIndex": "People",
+          "nodeLineageTag": "a0c4f312-60f3-47c4-8a95-c4ffa909a8a5",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 595.63414967060089,
+            "y": 83
+          },
+          "nodeIndex": "Returns",
+          "nodeLineageTag": "ae4a1d1f-371f-4cba-9000-82465dcd935a",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 879.63414967060089,
+            "y": 102
+          },
+          "nodeIndex": "Measures (2)",
+          "nodeLineageTag": "a15fb12b-3371-41d9-9090-a6a3d9e1e6c1",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 4
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
