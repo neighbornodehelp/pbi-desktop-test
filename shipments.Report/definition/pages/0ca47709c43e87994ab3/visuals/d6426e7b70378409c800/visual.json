@@ -1,13 +1,12 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
-  "name": "62262da783ef7a46310d",
+  "name": "d6426e7b70378409c800",
   "position": {
-    "x": 408,
-    "y": 216,
+    "x": 672,
+    "y": 288,
     "z": 0,
-    "height": 528,
-    "width": 576,
-    "tabOrder": 0
+    "height": 696,
+    "width": 840
   },
   "visual": {
     "visualType": "pieChart",
@@ -23,11 +22,11 @@
                       "Entity": "Measures (2)"
                     }
                   },
-                  "Property": "Total Quantity"
+                  "Property": "Total Profit"
                 }
               },
-              "queryRef": "Measures (2).Total Quantity",
-              "nativeQueryRef": "Total Quantity"
+              "queryRef": "Measures (2).Total Profit",
+              "nativeQueryRef": "Total Profit"
             },
             {
               "field": {
@@ -37,11 +36,11 @@
                       "Entity": "Measures (2)"
                     }
                   },
-                  "Property": "Total Orders"
+                  "Property": "Total Sales"
                 }
               },
-              "queryRef": "Measures (2).Total Orders",
-              "nativeQueryRef": "Total Orders"
+              "queryRef": "Measures (2).Total Sales",
+              "nativeQueryRef": "Total Sales"
             }
           ]
         }
@@ -56,7 +55,7 @@
                     "Entity": "Measures (2)"
                   }
                 },
-                "Property": "Total Quantity"
+                "Property": "Total Profit"
               }
             },
             "direction": "Descending"
